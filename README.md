@@ -16,7 +16,7 @@ Tools Used
 Dataset<br>
 The dataset used in this project contains country-wise COVID-19 data including confirmed cases, deaths, recoveries, and active cases over time.<br>
 <br><br>
----
+
 Steps Performed<br>
 
 - Loaded and explored the dataset<br>
